@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="254" viewBox="0 0 960 254" role="img" aria-labelledby="title">
+  <title id="title">Rahul Kumar (@KraaK3N), AI/ML and software development</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#111726"/>
+      <stop offset=".57" stop-color="#13172a"/>
+      <stop offset="1" stop-color="#25204b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7357e8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#7357e8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="600" y1="70" x2="885" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6ce6d0"/>
+      <stop offset=".53" stop-color="#9bafff"/>
+      <stop offset="1" stop-color="#c8adff"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#b8aaff" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x=".5" y=".5" width="959" height="253" rx="17"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0H960V254H0Z" fill="url(#background)"/>
+    <ellipse cx="778" cy="137" rx="284" ry="190" fill="url(#glow)"/>
+    <rect x="567" y="27" width="348" height="200" rx="11" fill="url(#grid)" stroke="#c1b0ff" stroke-opacity=".19"/>
+
+    <path d="M592 58V49H601M881 49H890V58M592 196V205H601M881 205H890V196" fill="none" stroke="#b2a5f7" stroke-opacity=".7" stroke-width="1.5"/>
+    <g fill="none" stroke="#a191ea" stroke-opacity=".42" stroke-width="1.5">
+      <path d="M617 78C662 78 673 58 713 58M617 78C663 78 669 103 713 103M617 78C663 78 669 152 713 152"/>
+      <path d="M617 127C662 127 673 58 713 58M617 127C663 127 669 152 713 152M617 127C661 127 671 196 713 196"/>
+      <path d="M617 177C661 177 671 103 713 103M617 177C661 177 671 152 713 152M617 177C661 177 671 196 713 196"/>
+      <path d="M713 58C767 58 783 92 835 92M713 103C767 103 783 161 835 161M713 152C767 152 783 92 835 92M713 196C767 196 783 161 835 161"/>
+    </g>
+    <g fill="none" stroke="url(#edge)" stroke-width="2.6" stroke-linecap="round">
+      <path d="M601 127H617C661 127 673 103 713 103C765 103 783 92 835 92H875"/>
+      <path d="M713 152C768 152 782 161 835 161H875" opacity=".66"/>
+    </g>
+    <g fill="#17182e" stroke="#a598e6" stroke-width="1.5">
+      <circle cx="617" cy="78" r="4"/>
+      <circle cx="617" cy="177" r="4"/>
+      <circle cx="713" cy="58" r="4"/>
+      <circle cx="713" cy="152" r="4"/>
+      <circle cx="713" cy="196" r="4"/>
+      <circle cx="835" cy="161" r="5"/>
+    </g>
+    <circle cx="617" cy="127" r="5" fill="#82f4da"/>
+    <circle cx="713" cy="103" r="5" fill="#a5c6ff"/>
+    <circle cx="835" cy="92" r="11" fill="#b7a4ff" opacity=".23"/>
+    <circle cx="835" cy="92" r="6" fill="#e7d9ff"/>
+    <circle cx="875" cy="92" r="2.5" fill="#d6baff"/>
+    <circle cx="875" cy="161" r="2.5" fill="#d6baff" opacity=".75"/>
+
+    <path d="M53 56h17" stroke="#7febce" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="83" y="63" fill="#8debd4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" letter-spacing="1.4">@KraaK3N</text>
+    <text x="49" y="151" fill="#f4f4ff" font-family="system-ui, -apple-system, sans-serif" font-size="80" font-weight="700" letter-spacing="-3">Rahul Kumar</text>
+    <text x="53" y="199" fill="#c2c9ec" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500">AI/ML <tspan fill="#8debd4">·</tspan> Software Development</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="253" rx="17" fill="none" stroke="#615d9b" stroke-opacity=".63"/>
+</svg>
